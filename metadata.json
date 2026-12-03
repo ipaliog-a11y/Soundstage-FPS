@@ -1,0 +1,6 @@
+{
+  "name": "Soundstage",
+  "description": "Explore iconic television rooms in first-person 3D with spatial audio, interactive scene trivia, and dynamic time-of-day lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
